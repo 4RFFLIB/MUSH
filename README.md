@@ -1,4 +1,18 @@
-![](./docs/img/MUSH_Logo.png)
+<div align="center">
+    <img src="./docs/img/MUSH_Logo.png" width="50%" />
+</div>
+
+----
+
+<div align="center">
+    <h3>Support My Work on Ko-fi</h3>
+    <p>If you find my projects helpful, consider leaving a tip to help keep them alive and growing!</p>
+    <a href="https://ko-fi.com/mushfw/goal?g=0">
+        <img src="./docs/img/support_me_on_kofi.png" alt="Ko-fi Banner" height="40" />
+    </a>
+</div>
+
+----
 
 # MUSH
 
